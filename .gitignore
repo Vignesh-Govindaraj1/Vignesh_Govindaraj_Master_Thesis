@@ -1,0 +1,26 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated research outputs
+breakout_model_priceaction.pkl
+breakout_scaler.pkl
+breakout_features.pkl
+market_sentiment_latest.csv
+
+# Local editor and system files
+.DS_Store
+.vscode/
+.idea/
