@@ -44,6 +44,10 @@ python -m compileall -q Python_Html_files
 
 This does not validate the environment, train a model or test application behaviour.
 
+## Independent reproducibility extension
+
+The [synthetic-data evaluation](research/README.md) provides a standalone, tested example of chronological splitting, label-horizon purging, training-only scaling and baseline comparison. It is not a reproduction of the thesis results and does not require the original database.
+
 ## Research limitations and next steps
 
 The original training script is retained for academic traceability. The following items should be resolved in a separately validated research revision before its evaluation is used as evidence of prospective performance:
